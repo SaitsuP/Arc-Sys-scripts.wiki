@@ -1,1 +1,1 @@
-Here you will find guides on how to use the scripts in the repository.
+Here you will find guides on how to use the scripts in the repository. Look at the pages on the right side for specifics on each script.
