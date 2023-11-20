@@ -1,1 +1,3 @@
-Here you will find guides on how to use the scripts in the repository. Look at the pages on the right side for specifics on each script.
+Here you will find guides on how to use the scripts in the repository.
+
+[CopyBonesPos.py](https://github.com/SaitsuP/Arc-Sys-scripts/wiki/CopyBonePos.py)
