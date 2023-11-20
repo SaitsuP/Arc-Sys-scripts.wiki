@@ -1,6 +1,6 @@
 **To use this script, you'll need [FModel](https://fmodel.app/).**
 
-It is recommended to use this script alongside ImportLightFromJson.py
+It is recommended to use this script alongside [importLightFromJson.py](https://github.com/SaitsuP/Arc-Sys-scripts/wiki/importLightFromJson.py)
 Look for the camera file you wanna import with FModel, right click and Save Properties.
 ![image](https://github.com/SaitsuP/Arc-Sys-scripts/assets/71902961/8f9b0f1e-2e81-4f32-88d8-c6965cd7a0c8)
 
