@@ -1,4 +1,5 @@
 **Before starting, keep in mind this works by bone names, so if there's any typos or slight differences in bone names between skeletons, this will not work.**
+**As well, if skeletons were exported through different means, there's a chance this will not work. For example, a skeleton imported through gltf and a skeleton exported through Noesis.**
 
 Select your destination skeleton, then hold down shift and select the source skeleton, like this:
 ![Screenshot_8](https://github.com/SaitsuP/Arc-Sys-scripts/assets/71902961/ea16a596-500b-4324-8aef-6b771e37c168)
