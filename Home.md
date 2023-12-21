@@ -8,3 +8,6 @@ Imports the camera animation from the game into Blender.
 
 [importLightFromJson.py](https://github.com/SaitsuP/Arc-Sys-scripts/wiki/importLightFromJson.py)
 Imports the light information from a camera animation from the game into Blender.
+
+[prepareAnimImports.py](https://github.com/SaitsuP/Arc-Sys-scripts/wiki/prepareAnimImports.py)
+Corrects all animations in bulk after you've imported them into Blender.
